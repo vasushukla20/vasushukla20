@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="300" viewBox="0 0 1000 300">
+
+  <rect width="1000" height="300" fill="#000000"/>
+
+  <g stroke="#333333" fill="none">
+    <circle cx="500" cy="150" r="120"/>
+    <ellipse cx="500" cy="150" rx="60" ry="120">
+      <animateTransform
+        attributeName="transform"
+        type="rotate"
+        from="0 500 150"
+        to="360 500 150"
+        dur="12s"
+        repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="500" cy="150" rx="120" ry="40"/>
+  </g>
+
+  <text x="500" y="145"
+        fill="#FFFFFF"
+        font-size="48"
+        font-family="monospace"
+        font-weight="bold"
+        text-anchor="middle"
+        letter-spacing="8">
+
+    VASU SHUKLA
+
+    <animate attributeName="opacity"
+             values="0;1;1"
+             dur="4s"
+             fill="freeze"/>
+  </text>
+
+  <text x="500" y="185"
+        fill="#AAAAAA"
+        font-size="14"
+        font-family="monospace"
+        text-anchor="middle"
+        letter-spacing="5">
+    ENGINEERING THE UNIMAGINED
+  </text>
+
+  <rect x="0" y="275" width="200"
+        height="2" fill="#FFFFFF">
+    <animate attributeName="x"
+             values="-200;1000"
+             dur="4s"
+             repeatCount="indefinite"/>
+  </rect>
+
+</svg>
