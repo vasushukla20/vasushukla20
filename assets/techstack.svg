@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="210" viewBox="0 0 1000 210">
+
+  <rect width="1000" height="210" fill="#000000"/>
+
+  <text x="500" y="38"
+        text-anchor="middle"
+        font-family="monospace"
+        font-size="20" letter-spacing="6"
+        fill="#FFFFFF">
+    TECHNOLOGICAL ARSENAL
+  </text>
+
+  <line x1="50" y1="60" x2="950" y2="60"
+        stroke="#444444"/>
+
+  <defs>
+    <clipPath id="window">
+      <rect x="20" y="65" width="960" height="130"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#window)"
+     font-family="monospace"
+     font-size="22" fill="#FFFFFF"
+     xml:space="preserve">
+
+    <g>
+      <text x="0" y="105" textLength="1200"
+            lengthAdjust="spacing">
+        PYTHON    /    JAVA    /    C    /    JAVASCRIPT    /
+      </text>
+
+      <text x="1200" y="105" textLength="1200"
+            lengthAdjust="spacing">
+        PYTHON    /    JAVA    /    C    /    JAVASCRIPT    /
+      </text>
+
+      <animateTransform attributeName="transform"
+        type="translate" from="0 0" to="-1200 0"
+        dur="18s" repeatCount="indefinite"/>
+    </g>
+
+    <g fill="#999999">
+      <text x="-1500" y="150" textLength="1500"
+            lengthAdjust="spacing">
+        REACT    /    FASTAPI    /    NUMPY    /    PANDAS    /    SCIKIT-LEARN    /
+      </text>
+
+      <text x="0" y="150" textLength="1500"
+            lengthAdjust="spacing">
+        REACT    /    FASTAPI    /    NUMPY    /    PANDAS    /    SCIKIT-LEARN    /
+      </text>
+
+      <animateTransform attributeName="transform"
+        type="translate" from="0 0" to="1500 0"
+        dur="24s" repeatCount="indefinite"/>
+    </g>
+
+  </g>
+
+  <line x1="50" y1="180" x2="950" y2="180"
+        stroke="#444444"/>
+
+</svg>
