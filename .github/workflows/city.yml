@@ -1,0 +1,57 @@
+name: Monochrome Contribution City
+
+on:
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Generate 3D City
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Convert to Monochrome
+        run: |
+          python - <<'PY'
+          import re
+          from pathlib import Path
+
+          path = Path("profile-3d-contrib/profile-night-view.svg")
+          svg = path.read_text()
+
+          def grayscale(match):
+              color = match.group(0)[1:]
+              r = int(color[0:2], 16)
+              g = int(color[2:4], 16)
+              b = int(color[4:6], 16)
+              gray = int(0.299*r + 0.587*g + 0.114*b)
+              return "#" + f"{gray:02x}" * 3
+
+          svg = re.sub(
+              r"#[0-9a-fA-F]{6}\b",
+              grayscale,
+              svg
+          )
+
+          Path("assets").mkdir(exist_ok=True)
+          Path("assets/city.svg").write_text(svg)
+          PY
+
+      - name: Save City
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add assets/city.svg
+          git diff --cached --quiet || git commit -m "Update contribution city"
+          git push
