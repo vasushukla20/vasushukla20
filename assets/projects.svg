@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="350" viewBox="0 0 1000 350">
+
+  <rect width="1000" height="350" fill="#000000"/>
+
+  <text x="500" y="35" fill="#FFFFFF"
+        font-family="monospace"
+        font-size="22" letter-spacing="6"
+        text-anchor="middle">
+    SELECTED WORKS
+  </text>
+
+  <g font-family="monospace">
+
+    <rect x="30" y="65" width="940" height="75"
+          rx="5" fill="#080808" stroke="#444444"/>
+
+    <text x="50" y="95" fill="#777777"
+          font-size="14">01 /</text>
+
+    <text x="120" y="95" fill="#FFFFFF"
+          font-size="22">MINDVAULT</text>
+
+    <text x="120" y="120" fill="#999999"
+          font-size="14">AI-powered knowledge management</text>
+
+    <rect x="30" y="155" width="940" height="75"
+          rx="5" fill="#080808" stroke="#444444"/>
+
+    <text x="50" y="185" fill="#777777"
+          font-size="14">02 /</text>
+
+    <text x="120" y="185" fill="#FFFFFF"
+          font-size="22">AI DAY ORGANISER</text>
+
+    <text x="120" y="210" fill="#999999"
+          font-size="14">PatchLens</text>
+
+    <rect x="30" y="245" width="940" height="75"
+          rx="5" fill="#080808" stroke="#444444"/>
+
+    <text x="50" y="275" fill="#777777"
+          font-size="14">03 /</text>
+
+    <text x="120" y="275" fill="#FFFFFF"
+          font-size="22">COMING SOON</text>
+
+    <text x="120" y="300" fill="#999999"
+          font-size="14">Retrieval augmented intelligence</text>
+
+  </g>
+
+  <g fill="#FFFFFF">
+
+    <rect x="30" y="65" width="3" height="75">
+      <animate attributeName="opacity"
+        values="0.2;1;0.2" dur="3s"
+        repeatCount="indefinite"/>
+    </rect>
+
+    <rect x="30" y="155" width="3" height="75">
+      <animate attributeName="opacity"
+        values="0.2;1;0.2" dur="3s" begin="1s"
+        repeatCount="indefinite"/>
+    </rect>
+
+    <rect x="30" y="245" width="3" height="75">
+      <animate attributeName="opacity"
+        values="0.2;1;0.2" dur="3s" begin="2s"
+        repeatCount="indefinite"/>
+    </rect>
+
+  </g>
+
+  <rect x="30" y="137" width="100"
+        height="2" fill="#FFFFFF">
+    <animate attributeName="x"
+      values="30;870;30" dur="5s"
+      repeatCount="indefinite"/>
+  </rect>
+
+  <rect x="30" y="227" width="100"
+        height="2" fill="#FFFFFF">
+    <animate attributeName="x"
+      values="870;30;870" dur="5s"
+      repeatCount="indefinite"/>
+  </rect>
+
+  <rect x="30" y="317" width="100"
+        height="2" fill="#FFFFFF">
+    <animate attributeName="x"
+      values="30;870;30" dur="5s"
+      repeatCount="indefinite"/>
+  </rect>
+
+</svg>
