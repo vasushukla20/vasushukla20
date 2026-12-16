@@ -1,1 +1,5 @@
-# github_layout
+<div align="center">
+
+![Animated Banner](assets/banner.svg)
+
+</div>
