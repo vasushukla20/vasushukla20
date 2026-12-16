@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="180"
+     viewBox="0 0 1000 180">
+
+  <rect width="1000" height="180" rx="10"
+        fill="#080808"/>
+
+  <rect x="1" y="1" width="998" height="178"
+        rx="10" fill="none" stroke="#444444"/>
+
+  <circle cx="25" cy="23" r="5" fill="#FFFFFF"/>
+  <circle cx="43" cy="23" r="5" fill="#888888"/>
+  <circle cx="61" cy="23" r="5" fill="#444444"/>
+
+  <text x="500" y="28" fill="#999999"
+        text-anchor="middle" font-size="12"
+        font-family="monospace">
+    VASU — TERMINAL
+  </text>
+
+  <line x1="0" y1="45" x2="1000" y2="45"
+        stroke="#333333"/>
+
+  <text x="25" y="80" fill="#AAAAAA"
+        font-family="monospace" font-size="16">
+    $ whoami
+  </text>
+
+  <defs>
+    <clipPath id="typing">
+      <rect x="25" y="90" width="0" height="45">
+        <animate attributeName="width"
+                 values="0;950;950;0"
+                 keyTimes="0;0.4;0.9;1"
+                 dur="4s"
+                 repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <g fill="#FFFFFF" font-family="monospace"
+     font-size="25" clip-path="url(#typing)">
+
+    <text x="25" y="120" opacity="1">
+      Computer Science Undergraduate
+      <animate attributeName="opacity"
+        values="1;0;0;0;1"
+        calcMode="discrete" dur="16s"
+        repeatCount="indefinite"/>
+    </text>
+
+    <text x="25" y="120" opacity="0">
+      Artificial Intelligence &amp; Machine Learning
+      <animate attributeName="opacity"
+        values="0;1;0;0;0"
+        calcMode="discrete" dur="16s"
+        repeatCount="indefinite"/>
+    </text>
+
+    <text x="25" y="120" opacity="0">
+      Developer &amp; Innovator
+      <animate attributeName="opacity"
+        values="0;0;1;0;0"
+        calcMode="discrete" dur="16s"
+        repeatCount="indefinite"/>
+    </text>
+
+    <text x="25" y="120" opacity="0">
+      Aspiring Entrepreneur
+      <animate attributeName="opacity"
+        values="0;0;0;1;0"
+        calcMode="discrete" dur="16s"
+        repeatCount="indefinite"/>
+    </text>
+
+  </g>
+
+  <text x="25" y="155" fill="#777777"
+        font-family="monospace" font-size="12">
+    SYSTEM ONLINE
+  </text>
+
+  <rect x="145" y="144" width="8" height="13"
+        fill="#FFFFFF">
+    <animate attributeName="opacity"
+             values="1;0;1"
+             dur="1s"
+             repeatCount="indefinite"/>
+  </rect>
+
+</svg>
